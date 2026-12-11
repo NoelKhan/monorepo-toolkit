@@ -1,0 +1,7 @@
+{
+  "name": "@acme/gateway",
+  "version": "0.1.0",
+  "dependencies": {
+    "graphql": "^16.9.0"
+  }
+}

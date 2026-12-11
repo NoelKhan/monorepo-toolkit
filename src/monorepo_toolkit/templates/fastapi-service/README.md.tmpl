@@ -1,0 +1,33 @@
+# {{title}}
+
+{{description}}
+
+This service was created with `mrt scaffold`. Replace this paragraph with what it does, who
+it is for and why it exists, so the next person (or the next Claude session) can pick it up
+without reading the code first.
+
+## Quick start
+
+```bash
+make ci      # creates .venv and runs the tests
+make run     # http://localhost:{{port}}/docs
+```
+
+## API
+
+- `GET /health` liveness probe
+- `GET /items/{item_id}` fetch one item
+
+## Next steps
+
+- Write the first real feature with a test next to it.
+- Keep `ci/run.sh` green before every push; it is the same check the monorepo runs.
+- Note decisions and open questions here as the project grows.
+
+## Layout
+
+See the file tree; tests live in `tests/` and the local CI entry point is `ci/run.sh`.
+
+## License
+
+MIT

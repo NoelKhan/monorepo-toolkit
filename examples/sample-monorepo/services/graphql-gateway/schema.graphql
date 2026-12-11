@@ -1,0 +1,13 @@
+type Invoice {
+  id: ID!
+  total: Int!
+}
+
+type Query {
+  invoice(id: ID!): Invoice
+  invoices: [Invoice!]!
+}
+
+type Mutation {
+  payInvoice(id: ID!): Invoice
+}

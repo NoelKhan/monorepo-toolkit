@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+# Run monorepo-toolkit from a checkout without installing it: bin/mrt <command> [options]
+here=$(cd "$(dirname "$0")/.." && pwd)
+export PYTHONPATH="$here/src${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPYCACHEPREFIX="${PYTHONPYCACHEPREFIX:-$here/.data/pycache}"
+exec "${MRT_PYTHON:-python3}" -m monorepo_toolkit "$@"

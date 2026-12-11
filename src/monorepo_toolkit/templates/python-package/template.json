@@ -1,0 +1,7 @@
+{
+  "description": "Python package with src/ layout, unittest tests and ci/run.sh",
+  "variables": {
+    "description": "A small Python package.",
+    "author": "Your Name"
+  }
+}

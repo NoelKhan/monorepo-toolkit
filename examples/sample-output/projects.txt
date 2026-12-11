@@ -1,0 +1,7 @@
+apps/legacy-admin
+apps/web
+packages/core-lib
+packages/design-system
+services/billing-api
+services/graphql-gateway
+services/notify-worker

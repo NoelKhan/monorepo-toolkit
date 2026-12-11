@@ -1,0 +1,15 @@
+digraph monorepo {
+  rankdir=BT;
+  node [shape=box, style="rounded", fontname="Helvetica"];
+  "apps/legacy-admin";
+  "apps/web";
+  "packages/core-lib";
+  "packages/design-system";
+  "services/billing-api";
+  "services/graphql-gateway";
+  "services/notify-worker";
+  "apps/web" -> "packages/design-system" [label="npm"];
+  "services/billing-api" -> "packages/core-lib" [label="import,path", style=dashed];
+  "services/billing-api" -> "services/notify-worker" [label="import", style=dashed, color=red];
+  "services/notify-worker" -> "services/billing-api" [label="import", style=dashed, color=red];
+}

@@ -1,0 +1,14 @@
+{
+  "projects": ["packages/*", "services/*", "apps/*"],
+  "health": {
+    "stale_days": 90,
+    "readme_min_words": 60,
+    "custom": [
+      {
+        "name": "owner file",
+        "any": ["OWNERS", "CODEOWNERS"],
+        "weight": 5
+      }
+    ]
+  }
+}

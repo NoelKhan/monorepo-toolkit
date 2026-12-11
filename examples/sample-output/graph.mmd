@@ -1,0 +1,13 @@
+graph BT
+  n_apps_legacy_admin["apps/legacy-admin"]
+  n_apps_web["apps/web"]
+  n_packages_core_lib["packages/core-lib"]
+  n_packages_design_system["packages/design-system"]
+  n_services_billing_api["services/billing-api"]
+  n_services_graphql_gateway["services/graphql-gateway"]
+  n_services_notify_worker["services/notify-worker"]
+  n_apps_web -->|npm| n_packages_design_system
+  n_services_billing_api -->|import,path| n_packages_core_lib
+  n_services_billing_api -.->|import| n_services_notify_worker
+  n_services_notify_worker -.->|import| n_services_billing_api
+  linkStyle 2,3 stroke:#c0392b,stroke-width:2px

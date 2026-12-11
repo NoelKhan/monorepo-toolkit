@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Local CI for {{name}}. Usage: ci/run.sh
+set -euo pipefail
+cd "$(dirname "$0")/.."
+node --test

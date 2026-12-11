@@ -1,0 +1,8 @@
+{
+  "description": "Node ES module library tested with node:test, no dependencies",
+  "variables": {
+    "description": "A small Node library.",
+    "author": "Your Name",
+    "scope": ""
+  }
+}

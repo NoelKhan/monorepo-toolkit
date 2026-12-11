@@ -1,0 +1,145 @@
+{
+  "projects": [
+    {
+      "id": "apps/legacy-admin",
+      "layer": 0,
+      "depends_on": [],
+      "dependents": [],
+      "downstream_count": 0,
+      "kinds": [],
+      "version": null,
+      "package": null
+    },
+    {
+      "id": "apps/web",
+      "layer": 1,
+      "depends_on": [
+        "packages/design-system"
+      ],
+      "dependents": [],
+      "downstream_count": 0,
+      "kinds": [
+        "node"
+      ],
+      "version": "0.9.0",
+      "package": "@acme/web"
+    },
+    {
+      "id": "packages/core-lib",
+      "layer": 0,
+      "depends_on": [],
+      "dependents": [
+        "services/billing-api"
+      ],
+      "downstream_count": 2,
+      "kinds": [
+        "python"
+      ],
+      "version": null,
+      "package": "acme-core"
+    },
+    {
+      "id": "packages/design-system",
+      "layer": 0,
+      "depends_on": [],
+      "dependents": [
+        "apps/web"
+      ],
+      "downstream_count": 1,
+      "kinds": [
+        "node"
+      ],
+      "version": "2.0.1",
+      "package": "@acme/design-system"
+    },
+    {
+      "id": "services/billing-api",
+      "layer": 1,
+      "depends_on": [
+        "packages/core-lib",
+        "services/notify-worker"
+      ],
+      "dependents": [
+        "services/notify-worker"
+      ],
+      "downstream_count": 1,
+      "kinds": [
+        "python"
+      ],
+      "version": null,
+      "package": null
+    },
+    {
+      "id": "services/graphql-gateway",
+      "layer": 0,
+      "depends_on": [],
+      "dependents": [],
+      "downstream_count": 0,
+      "kinds": [
+        "node"
+      ],
+      "version": "0.1.0",
+      "package": "@acme/gateway"
+    },
+    {
+      "id": "services/notify-worker",
+      "layer": 1,
+      "depends_on": [
+        "services/billing-api"
+      ],
+      "dependents": [
+        "services/billing-api"
+      ],
+      "downstream_count": 1,
+      "kinds": [
+        "python"
+      ],
+      "version": null,
+      "package": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "apps/web",
+      "to": "packages/design-system",
+      "kinds": [
+        "npm"
+      ]
+    },
+    {
+      "from": "services/billing-api",
+      "to": "packages/core-lib",
+      "kinds": [
+        "import",
+        "path"
+      ]
+    },
+    {
+      "from": "services/billing-api",
+      "to": "services/notify-worker",
+      "kinds": [
+        "import"
+      ]
+    },
+    {
+      "from": "services/notify-worker",
+      "to": "services/billing-api",
+      "kinds": [
+        "import"
+      ]
+    }
+  ],
+  "cycles": [
+    [
+      "services/billing-api",
+      "services/notify-worker"
+    ]
+  ],
+  "stats": {
+    "projects": 7,
+    "edges": 4,
+    "cycles": 1,
+    "isolated": 2,
+    "max_layer": 1
+  }
+}

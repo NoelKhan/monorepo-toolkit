@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Local CI for {{name}}: venv, pinned deps, then pytest. Usage: ci/run.sh
+set -euo pipefail
+cd "$(dirname "$0")/.."
+[ -x .venv/bin/python ] || python3 -m venv .venv
+.venv/bin/python -m pip install -q -r requirements.txt pytest
+.venv/bin/python -m pytest -q

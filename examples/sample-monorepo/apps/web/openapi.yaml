@@ -1,0 +1,11 @@
+openapi: 3.0.3
+info:
+  title: Acme web BFF
+  version: 0.9.0
+paths:
+  /api/session:
+    get:
+      summary: Current session
+  /api/checkout:
+    post:
+      summary: Start checkout

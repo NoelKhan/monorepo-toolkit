@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Local CI for {{name}}: compile, then the tests. Usage: ci/run.sh
+set -euo pipefail
+cd "$(dirname "$0")/.."
+PY="${PYTHON:-python3}"
+"$PY" -m compileall -q src tests
+PYTHONPATH=src "$PY" -m unittest discover -s tests -v

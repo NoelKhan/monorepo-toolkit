@@ -1,0 +1,8 @@
+{
+  "description": "FastAPI service with a health route, pinned requirements and tests",
+  "variables": {
+    "description": "A small HTTP service.",
+    "author": "Your Name",
+    "port": "8000"
+  }
+}

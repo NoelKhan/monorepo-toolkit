@@ -1,0 +1,22 @@
+{
+  "projects": ["*"],
+  "exclude": ["docs", "scripts", "node_modules"],
+  "health": {
+    "stale_days": 120,
+    "readme_min_words": 120
+  },
+  "score": {
+    "complete_at": 80,
+    "rules": [
+      { "name": "README", "any": ["README.md"], "weight": 15 },
+      { "name": "LICENSE", "any": ["LICENSE", "LICENSE.md"], "weight": 10 },
+      { "name": "ROADMAP", "any": ["ROADMAP.md"], "weight": 10 },
+      { "name": "prompts", "all": ["docs/prompts/README.md", "docs/prompts/_template.md"], "weight": 10 },
+      { "name": "local CI", "any": ["ci/run.sh"], "weight": 15 },
+      { "name": "tests", "any": ["tests/", "test/", "__tests__/", "src/test/"], "weight": 15 },
+      { "name": "examples", "any": ["examples/"], "weight": 5 },
+      { "name": "contributing", "all": ["CONTRIBUTING.md", "CODE_OF_CONDUCT.md"], "weight": 10 },
+      { "name": "issue templates", "any": [".github/ISSUE_TEMPLATE/"], "weight": 10 }
+    ]
+  }
+}

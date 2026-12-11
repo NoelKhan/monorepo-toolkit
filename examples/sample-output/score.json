@@ -1,0 +1,571 @@
+{
+  "projects": [
+    {
+      "project": "packages/core-lib",
+      "score": 100.0,
+      "rules": [
+        {
+          "name": "README",
+          "credit": 1.0,
+          "weight": 20.0,
+          "missing": []
+        },
+        {
+          "name": "license",
+          "credit": 1.0,
+          "weight": 10.0,
+          "missing": []
+        },
+        {
+          "name": "tests folder",
+          "credit": 1.0,
+          "weight": 20.0,
+          "missing": []
+        },
+        {
+          "name": "build manifest",
+          "credit": 1.0,
+          "weight": 15.0,
+          "missing": []
+        },
+        {
+          "name": "task runner",
+          "credit": 1.0,
+          "weight": 10.0,
+          "missing": []
+        },
+        {
+          "name": "local CI",
+          "credit": 1.0,
+          "weight": 15.0,
+          "missing": []
+        },
+        {
+          "name": "gitignore",
+          "credit": 1.0,
+          "weight": 5.0,
+          "missing": []
+        },
+        {
+          "name": "contributing guide",
+          "credit": 1.0,
+          "weight": 5.0,
+          "missing": []
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "project": "packages/design-system",
+      "score": 95.0,
+      "rules": [
+        {
+          "name": "README",
+          "credit": 1.0,
+          "weight": 20.0,
+          "missing": []
+        },
+        {
+          "name": "license",
+          "credit": 1.0,
+          "weight": 10.0,
+          "missing": []
+        },
+        {
+          "name": "tests folder",
+          "credit": 1.0,
+          "weight": 20.0,
+          "missing": []
+        },
+        {
+          "name": "build manifest",
+          "credit": 1.0,
+          "weight": 15.0,
+          "missing": []
+        },
+        {
+          "name": "task runner",
+          "credit": 1.0,
+          "weight": 10.0,
+          "missing": []
+        },
+        {
+          "name": "local CI",
+          "credit": 1.0,
+          "weight": 15.0,
+          "missing": []
+        },
+        {
+          "name": "gitignore",
+          "credit": 1.0,
+          "weight": 5.0,
+          "missing": []
+        },
+        {
+          "name": "contributing guide",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            "CONTRIBUTING.md",
+            ".github/CONTRIBUTING.md"
+          ]
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "project": "services/billing-api",
+      "score": 70.0,
+      "rules": [
+        {
+          "name": "README",
+          "credit": 1.0,
+          "weight": 20.0,
+          "missing": []
+        },
+        {
+          "name": "license",
+          "credit": 0.0,
+          "weight": 10.0,
+          "missing": [
+            "LICENSE",
+            "LICENSE.md",
+            "LICENSE.txt",
+            "COPYING"
+          ]
+        },
+        {
+          "name": "tests folder",
+          "credit": 1.0,
+          "weight": 20.0,
+          "missing": []
+        },
+        {
+          "name": "build manifest",
+          "credit": 1.0,
+          "weight": 15.0,
+          "missing": []
+        },
+        {
+          "name": "task runner",
+          "credit": 0.0,
+          "weight": 10.0,
+          "missing": [
+            "Makefile",
+            "justfile",
+            "Taskfile.yml",
+            "package.json"
+          ]
+        },
+        {
+          "name": "local CI",
+          "credit": 1.0,
+          "weight": 15.0,
+          "missing": []
+        },
+        {
+          "name": "gitignore",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            ".gitignore"
+          ]
+        },
+        {
+          "name": "contributing guide",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            "CONTRIBUTING.md",
+            ".github/CONTRIBUTING.md"
+          ]
+        }
+      ],
+      "status": "partial"
+    },
+    {
+      "project": "apps/web",
+      "score": 45.0,
+      "rules": [
+        {
+          "name": "README",
+          "credit": 1.0,
+          "weight": 20.0,
+          "missing": []
+        },
+        {
+          "name": "license",
+          "credit": 0.0,
+          "weight": 10.0,
+          "missing": [
+            "LICENSE",
+            "LICENSE.md",
+            "LICENSE.txt",
+            "COPYING"
+          ]
+        },
+        {
+          "name": "tests folder",
+          "credit": 0.0,
+          "weight": 20.0,
+          "missing": [
+            "tests/",
+            "test/",
+            "__tests__/",
+            "spec/",
+            "src/test/"
+          ]
+        },
+        {
+          "name": "build manifest",
+          "credit": 1.0,
+          "weight": 15.0,
+          "missing": []
+        },
+        {
+          "name": "task runner",
+          "credit": 1.0,
+          "weight": 10.0,
+          "missing": []
+        },
+        {
+          "name": "local CI",
+          "credit": 0.0,
+          "weight": 15.0,
+          "missing": [
+            "ci/run.sh",
+            ".github/workflows/",
+            ".gitlab-ci.yml",
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "name": "gitignore",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            ".gitignore"
+          ]
+        },
+        {
+          "name": "contributing guide",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            "CONTRIBUTING.md",
+            ".github/CONTRIBUTING.md"
+          ]
+        }
+      ],
+      "status": "low"
+    },
+    {
+      "project": "services/graphql-gateway",
+      "score": 45.0,
+      "rules": [
+        {
+          "name": "README",
+          "credit": 1.0,
+          "weight": 20.0,
+          "missing": []
+        },
+        {
+          "name": "license",
+          "credit": 0.0,
+          "weight": 10.0,
+          "missing": [
+            "LICENSE",
+            "LICENSE.md",
+            "LICENSE.txt",
+            "COPYING"
+          ]
+        },
+        {
+          "name": "tests folder",
+          "credit": 0.0,
+          "weight": 20.0,
+          "missing": [
+            "tests/",
+            "test/",
+            "__tests__/",
+            "spec/",
+            "src/test/"
+          ]
+        },
+        {
+          "name": "build manifest",
+          "credit": 1.0,
+          "weight": 15.0,
+          "missing": []
+        },
+        {
+          "name": "task runner",
+          "credit": 1.0,
+          "weight": 10.0,
+          "missing": []
+        },
+        {
+          "name": "local CI",
+          "credit": 0.0,
+          "weight": 15.0,
+          "missing": [
+            "ci/run.sh",
+            ".github/workflows/",
+            ".gitlab-ci.yml",
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "name": "gitignore",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            ".gitignore"
+          ]
+        },
+        {
+          "name": "contributing guide",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            "CONTRIBUTING.md",
+            ".github/CONTRIBUTING.md"
+          ]
+        }
+      ],
+      "status": "low"
+    },
+    {
+      "project": "services/notify-worker",
+      "score": 35.0,
+      "rules": [
+        {
+          "name": "README",
+          "credit": 1.0,
+          "weight": 20.0,
+          "missing": []
+        },
+        {
+          "name": "license",
+          "credit": 0.0,
+          "weight": 10.0,
+          "missing": [
+            "LICENSE",
+            "LICENSE.md",
+            "LICENSE.txt",
+            "COPYING"
+          ]
+        },
+        {
+          "name": "tests folder",
+          "credit": 0.0,
+          "weight": 20.0,
+          "missing": [
+            "tests/",
+            "test/",
+            "__tests__/",
+            "spec/",
+            "src/test/"
+          ]
+        },
+        {
+          "name": "build manifest",
+          "credit": 1.0,
+          "weight": 15.0,
+          "missing": []
+        },
+        {
+          "name": "task runner",
+          "credit": 0.0,
+          "weight": 10.0,
+          "missing": [
+            "Makefile",
+            "justfile",
+            "Taskfile.yml",
+            "package.json"
+          ]
+        },
+        {
+          "name": "local CI",
+          "credit": 0.0,
+          "weight": 15.0,
+          "missing": [
+            "ci/run.sh",
+            ".github/workflows/",
+            ".gitlab-ci.yml",
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "name": "gitignore",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            ".gitignore"
+          ]
+        },
+        {
+          "name": "contributing guide",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            "CONTRIBUTING.md",
+            ".github/CONTRIBUTING.md"
+          ]
+        }
+      ],
+      "status": "low"
+    },
+    {
+      "project": "apps/legacy-admin",
+      "score": 20.0,
+      "rules": [
+        {
+          "name": "README",
+          "credit": 1.0,
+          "weight": 20.0,
+          "missing": []
+        },
+        {
+          "name": "license",
+          "credit": 0.0,
+          "weight": 10.0,
+          "missing": [
+            "LICENSE",
+            "LICENSE.md",
+            "LICENSE.txt",
+            "COPYING"
+          ]
+        },
+        {
+          "name": "tests folder",
+          "credit": 0.0,
+          "weight": 20.0,
+          "missing": [
+            "tests/",
+            "test/",
+            "__tests__/",
+            "spec/",
+            "src/test/"
+          ]
+        },
+        {
+          "name": "build manifest",
+          "credit": 0.0,
+          "weight": 15.0,
+          "missing": [
+            "pyproject.toml",
+            "setup.py",
+            "requirements.txt",
+            "package.json",
+            "go.mod",
+            "Cargo.toml",
+            "pom.xml",
+            "build.gradle"
+          ]
+        },
+        {
+          "name": "task runner",
+          "credit": 0.0,
+          "weight": 10.0,
+          "missing": [
+            "Makefile",
+            "justfile",
+            "Taskfile.yml",
+            "package.json"
+          ]
+        },
+        {
+          "name": "local CI",
+          "credit": 0.0,
+          "weight": 15.0,
+          "missing": [
+            "ci/run.sh",
+            ".github/workflows/",
+            ".gitlab-ci.yml",
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "name": "gitignore",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            ".gitignore"
+          ]
+        },
+        {
+          "name": "contributing guide",
+          "credit": 0.0,
+          "weight": 5.0,
+          "missing": [
+            "CONTRIBUTING.md",
+            ".github/CONTRIBUTING.md"
+          ]
+        }
+      ],
+      "status": "low"
+    }
+  ],
+  "rules": [
+    {
+      "name": "README",
+      "weight": 20
+    },
+    {
+      "name": "license",
+      "weight": 10
+    },
+    {
+      "name": "tests folder",
+      "weight": 20
+    },
+    {
+      "name": "build manifest",
+      "weight": 15
+    },
+    {
+      "name": "task runner",
+      "weight": 10
+    },
+    {
+      "name": "local CI",
+      "weight": 15
+    },
+    {
+      "name": "gitignore",
+      "weight": 5
+    },
+    {
+      "name": "contributing guide",
+      "weight": 5
+    }
+  ],
+  "stats": {
+    "projects": 7,
+    "average": 58.6,
+    "complete": 2,
+    "most_missed": [
+      [
+        "contributing guide",
+        6
+      ],
+      [
+        "gitignore",
+        5
+      ],
+      [
+        "license",
+        5
+      ],
+      [
+        "local CI",
+        4
+      ],
+      [
+        "tests folder",
+        4
+      ]
+    ]
+  }
+}

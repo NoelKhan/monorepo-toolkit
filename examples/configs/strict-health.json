@@ -1,0 +1,19 @@
+{
+  "health": {
+    "stale_days": 30,
+    "readme_min_words": 200,
+    "healthy_at": 90,
+    "warning_at": 70,
+    "rules": {
+      "tests": { "weight": 35 },
+      "ci": { "weight": 30 },
+      "fresh": { "weight": 10 },
+      "lockfile": { "weight": 15 },
+      "readme": { "weight": 10 }
+    },
+    "custom": [
+      { "name": "security policy", "any": ["SECURITY.md", ".github/SECURITY.md"], "weight": 5 },
+      { "name": "changelog", "any": ["CHANGELOG.md"], "weight": 5 }
+    ]
+  }
+}

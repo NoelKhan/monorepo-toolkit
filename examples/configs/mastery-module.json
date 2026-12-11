@@ -1,0 +1,18 @@
+{
+  "projects": ["*-mastery"],
+  "score": {
+    "complete_at": 80,
+    "rules": [
+      { "name": "README", "any": ["README.md"], "weight": 15 },
+      { "name": "Makefile", "any": ["Makefile"], "weight": 15 },
+      { "name": "requirements", "any": ["requirements.txt"], "weight": 10 },
+      { "name": "run_demos.py", "any": ["run_demos.py"], "weight": 15 },
+      { "name": "verify script", "glob": "verify_*.py", "weight": 15 },
+      {
+        "name": "tiers",
+        "all": ["01-beginner/", "02-intermediate/", "03-advanced/", "04-master/"],
+        "weight": 30
+      }
+    ]
+  }
+}

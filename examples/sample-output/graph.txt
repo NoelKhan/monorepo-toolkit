@@ -1,0 +1,7 @@
+7 projects, 4 dependencies, 1 cycle(s), 2 isolated
+  [1] apps/web -> packages/design-system
+  [0] packages/core-lib -> -
+  [0] packages/design-system -> -
+  [1] services/billing-api -> packages/core-lib, services/notify-worker
+  [1] services/notify-worker -> services/billing-api
+  cycle: services/billing-api -> services/notify-worker -> services/billing-api

@@ -1,0 +1,13 @@
+{
+  "project": "packages/core-lib",
+  "direct_dependencies": [],
+  "direct_dependents": [
+    "services/billing-api"
+  ],
+  "downstream": [
+    "services/billing-api",
+    "services/notify-worker"
+  ],
+  "impact_score": 2,
+  "risk": "low"
+}

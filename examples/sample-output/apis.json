@@ -1,0 +1,167 @@
+{
+  "endpoints": [
+    {
+      "project": "apps/legacy-admin",
+      "kind": "readme",
+      "method": "GET",
+      "path": "/admin/users",
+      "file": "apps/legacy-admin/README.md",
+      "line": 4,
+      "summary": ""
+    },
+    {
+      "project": "apps/legacy-admin",
+      "kind": "readme",
+      "method": "POST",
+      "path": "/admin/users/{id}/disable",
+      "file": "apps/legacy-admin/README.md",
+      "line": 6,
+      "summary": ""
+    },
+    {
+      "project": "apps/web",
+      "kind": "openapi",
+      "method": "POST",
+      "path": "/api/checkout",
+      "file": "apps/web/openapi.yaml",
+      "line": 0,
+      "summary": ""
+    },
+    {
+      "project": "apps/web",
+      "kind": "openapi",
+      "method": "GET",
+      "path": "/api/session",
+      "file": "apps/web/openapi.yaml",
+      "line": 0,
+      "summary": ""
+    },
+    {
+      "project": "apps/web",
+      "kind": "express",
+      "method": "GET",
+      "path": "/",
+      "file": "apps/web/server.js",
+      "line": 6,
+      "summary": ""
+    },
+    {
+      "project": "apps/web",
+      "kind": "express",
+      "method": "GET",
+      "path": "/api/session",
+      "file": "apps/web/server.js",
+      "line": 7,
+      "summary": ""
+    },
+    {
+      "project": "apps/web",
+      "kind": "express",
+      "method": "POST",
+      "path": "/api/checkout",
+      "file": "apps/web/server.js",
+      "line": 8,
+      "summary": ""
+    },
+    {
+      "project": "services/billing-api",
+      "kind": "fastapi",
+      "method": "GET",
+      "path": "/health",
+      "file": "services/billing-api/billing_api/main.py",
+      "line": 11,
+      "summary": "Liveness probe."
+    },
+    {
+      "project": "services/billing-api",
+      "kind": "fastapi",
+      "method": "GET",
+      "path": "/invoices/{invoice_id}",
+      "file": "services/billing-api/billing_api/main.py",
+      "line": 17,
+      "summary": "Fetch one invoice."
+    },
+    {
+      "project": "services/billing-api",
+      "kind": "fastapi",
+      "method": "POST",
+      "path": "/invoices",
+      "file": "services/billing-api/billing_api/main.py",
+      "line": 23,
+      "summary": "Create an invoice and queue its receipt email."
+    },
+    {
+      "project": "services/graphql-gateway",
+      "kind": "graphql",
+      "method": "QUERY",
+      "path": "invoice",
+      "file": "services/graphql-gateway/schema.graphql",
+      "line": 0,
+      "summary": ""
+    },
+    {
+      "project": "services/graphql-gateway",
+      "kind": "graphql",
+      "method": "QUERY",
+      "path": "invoices",
+      "file": "services/graphql-gateway/schema.graphql",
+      "line": 0,
+      "summary": ""
+    },
+    {
+      "project": "services/graphql-gateway",
+      "kind": "graphql",
+      "method": "MUTATION",
+      "path": "payInvoice",
+      "file": "services/graphql-gateway/schema.graphql",
+      "line": 0,
+      "summary": ""
+    },
+    {
+      "project": "services/notify-worker",
+      "kind": "flask",
+      "method": "GET",
+      "path": "/jobs",
+      "file": "services/notify-worker/notify_worker/app.py",
+      "line": 8,
+      "summary": "List or enqueue jobs."
+    },
+    {
+      "project": "services/notify-worker",
+      "kind": "flask",
+      "method": "POST",
+      "path": "/jobs",
+      "file": "services/notify-worker/notify_worker/app.py",
+      "line": 8,
+      "summary": "List or enqueue jobs."
+    },
+    {
+      "project": "services/notify-worker",
+      "kind": "flask",
+      "method": "DELETE",
+      "path": "/jobs/<int:job_id>",
+      "file": "services/notify-worker/notify_worker/app.py",
+      "line": 14,
+      "summary": "Cancel one job."
+    }
+  ],
+  "stats": {
+    "endpoints": 16,
+    "services": 5,
+    "by_kind": {
+      "express": 3,
+      "fastapi": 3,
+      "flask": 3,
+      "graphql": 3,
+      "openapi": 2,
+      "readme": 2
+    }
+  },
+  "services": {
+    "apps/legacy-admin": 2,
+    "apps/web": 5,
+    "services/billing-api": 3,
+    "services/graphql-gateway": 3,
+    "services/notify-worker": 3
+  }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dependency graph</title><style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1f;--muted:#6b6b70;--line:#e2e2e0;--accent:#2f6fde;
+--ok:#1f8a4c;--warn:#b7791f;--bad:#c0392b;--chip:#eef2fb}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1d1d20;--ink:#ececef;--muted:#9a9aa2;
+--line:#2e2e33;--accent:#6c9cff;--ok:#4cc47f;--warn:#e0a84a;--bad:#ef6b5c;--chip:#232a3a}}
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+background:var(--bg);color:var(--ink)}main{max-width:1180px;margin:0 auto;padding:24px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 10px}.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.card .v{font-size:26px;font-weight:650}.card .k{color:var(--muted);font-size:12px;text-transform:uppercase}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;
+overflow:hidden}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);text-transform:uppercase;cursor:pointer;user-select:none;white-space:nowrap}
+tr:last-child td{border-bottom:0}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.healthy,.complete,.pass{color:var(--ok)}.warning,.partial{color:var(--warn)}.critical,.fail,.low{color:var(--bad)}
+.chip{display:inline-block;background:var(--chip);border-radius:6px;padding:1px 7px;margin:2px;font-size:12px}
+.m{font:600 11px ui-monospace,Menlo,monospace;padding:1px 6px;border-radius:4px;color:#fff;background:#777}
+.m.GET{background:#2f6fde}.m.POST{background:#1f8a4c}.m.PUT,.m.PATCH{background:#b7791f}.m.DELETE{background:#c0392b}
+.svgwrap{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:auto;padding:8px}
+svg text{fill:var(--ink);font:12px -apple-system,sans-serif}svg .nb{fill:var(--card);stroke:var(--accent)}
+svg .cyc{stroke:var(--bad)}svg .e{stroke:var(--muted);fill:none}svg .ec{stroke:var(--bad)}
+nav a{color:var(--accent);margin-right:14px;text-decoration:none}input[type=search]{padding:6px 10px;
+border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:260px}
+code{font:12px ui-monospace,Menlo,monospace}
+</style></head><body><main><h1>Dependency graph</h1><div class="cards"><div class="card"><div class="k">projects</div><div class="v">7</div></div><div class="card"><div class="k">edges</div><div class="v">4</div></div><div class="card"><div class="k">cycles</div><div class="v">1</div></div><div class="card"><div class="k">isolated</div><div class="v">2</div></div><div class="card"><div class="k">layers</div><div class="v">2</div></div></div><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" width="702" height="190" viewBox="0 0 702 190"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#888"/></marker></defs><path class="e" marker-end="url(#ah)" d="M593,70 C593,100 484,90 484,120"><title>apps/web -> packages/design-system (npm)</title></path><path class="e" marker-end="url(#ah)" d="M375,70 C375,100 266,90 266,120"><title>services/billing-api -> packages/core-lib (import,path)</title></path><path class="e ec" stroke-dasharray="4 3" marker-end="url(#ah)" d="M290,48 C270,14 262,14 242,48"><title>services/billing-api -> services/notify-worker (import)</title></path><path class="e ec" stroke-dasharray="4 3" marker-end="url(#ah)" d="M242,62 C262,96 270,96 290,62"><title>services/notify-worker -> services/billing-api (import)</title></path><g><title>apps/web</title><rect class="nb" x="508" y="40" width="170" height="30" rx="7"/><text x="593" y="59" text-anchor="middle">apps/web</text></g><g><title>packages/core-lib</title><rect class="nb" x="181" y="120" width="170" height="30" rx="7"/><text x="266" y="139" text-anchor="middle">packages/core-lib</text></g><g><title>packages/design-system</title><rect class="nb" x="399" y="120" width="170" height="30" rx="7"/><text x="484" y="139" text-anchor="middle">packages/design-system</text></g><g><title>services/billing-api</title><rect class="nb cyc" x="290" y="40" width="170" height="30" rx="7"/><text x="375" y="59" text-anchor="middle">services/billing-api</text></g><g><title>services/notify-worker</title><rect class="nb cyc" x="72" y="40" width="170" height="30" rx="7"/><text x="157" y="59" text-anchor="middle">services/notify-worker</text></g></svg></div><h3>Cycles</h3><ul><li>services/billing-api -&gt; services/notify-worker -&gt; services/billing-api</li></ul><h3>No internal dependencies (2)</h3><div><span class="chip">apps/legacy-admin</span><span class="chip">services/graphql-gateway</span></div></main><script>
+document.querySelectorAll('table.sort').forEach(function(t){t.querySelectorAll('th').forEach(function(th,i){
+th.onclick=function(){var b=t.tBodies[0],r=[].slice.call(b.rows),d=th.dataset.d==='a'?'d':'a';th.dataset.d=d;
+r.sort(function(x,y){var p=x.cells[i].dataset.s||x.cells[i].textContent,q=y.cells[i].dataset.s||y.cells[i].textContent,
+a=parseFloat(p),c=parseFloat(q),v=(!isNaN(a)&&!isNaN(c))?a-c:p.localeCompare(q);return d==='a'?v:-v});
+r.forEach(function(e){b.appendChild(e)})}})});
+document.querySelectorAll('input[data-filter]').forEach(function(f){f.oninput=function(){var q=f.value.toLowerCase();
+document.querySelectorAll('#'+f.dataset.filter+' tbody tr').forEach(function(r){
+r.style.display=r.textContent.toLowerCase().indexOf(q)<0?'none':''})}});
+</script></body></html>

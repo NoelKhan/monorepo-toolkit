@@ -1,0 +1,5 @@
+.PHONY: test ci
+test:
+	PYTHONPATH=src python3 -m unittest discover -s tests
+ci:
+	ci/run.sh

@@ -1,0 +1,17 @@
+"""{{title}} HTTP API."""
+
+from fastapi import FastAPI
+
+app = FastAPI(title="{{title}}", version="0.1.0")
+
+
+@app.get("/health")
+def health() -> dict:
+    """Liveness probe."""
+    return {"status": "ok"}
+
+
+@app.get("/items/{item_id}")
+def read_item(item_id: int) -> dict:
+    """Fetch one item by id."""
+    return {"id": item_id}

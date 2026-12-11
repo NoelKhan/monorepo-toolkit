@@ -1,0 +1,16 @@
+import unittest
+
+from {{package}} import greet
+from {{package}}.cli import main
+
+
+class GreetTest(unittest.TestCase):
+    def test_greet(self):
+        self.assertEqual(greet("ci"), "hello, ci")
+
+    def test_cli(self):
+        self.assertEqual(main(["ci"]), 0)
+
+
+if __name__ == "__main__":
+    unittest.main()

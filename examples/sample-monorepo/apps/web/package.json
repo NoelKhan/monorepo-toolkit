@@ -1,0 +1,11 @@
+{
+  "name": "@acme/web",
+  "version": "0.9.0",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@acme/design-system": "*",
+    "express": "^4.21.0"
+  }
+}

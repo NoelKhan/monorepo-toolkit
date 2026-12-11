@@ -1,0 +1,5 @@
+.PHONY: run ci
+run:
+	.venv/bin/uvicorn app.main:app --reload --port {{port}}
+ci:
+	ci/run.sh

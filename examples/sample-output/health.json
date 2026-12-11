@@ -1,0 +1,271 @@
+{
+  "projects": [
+    {
+      "project": "services/notify-worker",
+      "score": 6.9,
+      "status": "critical",
+      "checks": {
+        "tests": {
+          "credit": 0.0,
+          "weight": 25.0,
+          "detail": "no test files found"
+        },
+        "ci": {
+          "credit": 0.0,
+          "weight": 20.0,
+          "detail": "no CI found"
+        },
+        "fresh": {
+          "credit": null,
+          "weight": 15.0,
+          "detail": "not a git checkout"
+        },
+        "lockfile": {
+          "credit": 0.0,
+          "weight": 15.0,
+          "detail": "missing Python lock or == pins"
+        },
+        "readme": {
+          "credit": 0.25,
+          "weight": 25.0,
+          "detail": "4 words; missing 60+ words, code example, setup/usage section"
+        },
+        "owner file": {
+          "credit": 0.0,
+          "weight": 5.0,
+          "detail": "missing OWNERS, CODEOWNERS"
+        }
+      }
+    },
+    {
+      "project": "apps/legacy-admin",
+      "score": 8.3,
+      "status": "critical",
+      "checks": {
+        "tests": {
+          "credit": 0.0,
+          "weight": 25.0,
+          "detail": "no test files found"
+        },
+        "ci": {
+          "credit": 0.0,
+          "weight": 20.0,
+          "detail": "no CI found"
+        },
+        "fresh": {
+          "credit": null,
+          "weight": 15.0,
+          "detail": "not a git checkout"
+        },
+        "lockfile": {
+          "credit": null,
+          "weight": 15.0,
+          "detail": "no package manifest"
+        },
+        "readme": {
+          "credit": 0.25,
+          "weight": 25.0,
+          "detail": "16 words; missing 60+ words, code example, setup/usage section"
+        },
+        "owner file": {
+          "credit": 0.0,
+          "weight": 5.0,
+          "detail": "missing OWNERS, CODEOWNERS"
+        }
+      }
+    },
+    {
+      "project": "services/graphql-gateway",
+      "score": 27.8,
+      "status": "critical",
+      "checks": {
+        "tests": {
+          "credit": 0.0,
+          "weight": 25.0,
+          "detail": "no test files found"
+        },
+        "ci": {
+          "credit": 0.0,
+          "weight": 20.0,
+          "detail": "no CI found"
+        },
+        "fresh": {
+          "credit": null,
+          "weight": 15.0,
+          "detail": "not a git checkout"
+        },
+        "lockfile": {
+          "credit": 0.0,
+          "weight": 15.0,
+          "detail": "missing npm lockfile"
+        },
+        "readme": {
+          "credit": 1.0,
+          "weight": 25.0,
+          "detail": "67 words"
+        },
+        "owner file": {
+          "credit": 0.0,
+          "weight": 5.0,
+          "detail": "missing OWNERS, CODEOWNERS"
+        }
+      }
+    },
+    {
+      "project": "apps/web",
+      "score": 72.2,
+      "status": "warning",
+      "checks": {
+        "tests": {
+          "credit": 1.0,
+          "weight": 25.0,
+          "detail": "1 test file(s)"
+        },
+        "ci": {
+          "credit": 0.0,
+          "weight": 20.0,
+          "detail": "no CI found"
+        },
+        "fresh": {
+          "credit": null,
+          "weight": 15.0,
+          "detail": "not a git checkout"
+        },
+        "lockfile": {
+          "credit": 1.0,
+          "weight": 15.0,
+          "detail": "dependencies locked"
+        },
+        "readme": {
+          "credit": 1.0,
+          "weight": 25.0,
+          "detail": "60 words"
+        },
+        "owner file": {
+          "credit": 0.0,
+          "weight": 5.0,
+          "detail": "missing OWNERS, CODEOWNERS"
+        }
+      }
+    },
+    {
+      "project": "packages/design-system",
+      "score": 94.4,
+      "status": "healthy",
+      "checks": {
+        "tests": {
+          "credit": 1.0,
+          "weight": 25.0,
+          "detail": "1 test file(s)"
+        },
+        "ci": {
+          "credit": 1.0,
+          "weight": 20.0,
+          "detail": "own CI: ci/run.sh"
+        },
+        "fresh": {
+          "credit": null,
+          "weight": 15.0,
+          "detail": "not a git checkout"
+        },
+        "lockfile": {
+          "credit": 1.0,
+          "weight": 15.0,
+          "detail": "dependencies locked"
+        },
+        "readme": {
+          "credit": 1.0,
+          "weight": 25.0,
+          "detail": "65 words"
+        },
+        "owner file": {
+          "credit": 0.0,
+          "weight": 5.0,
+          "detail": "missing OWNERS, CODEOWNERS"
+        }
+      }
+    },
+    {
+      "project": "services/billing-api",
+      "score": 94.4,
+      "status": "healthy",
+      "checks": {
+        "tests": {
+          "credit": 1.0,
+          "weight": 25.0,
+          "detail": "1 test file(s)"
+        },
+        "ci": {
+          "credit": 1.0,
+          "weight": 20.0,
+          "detail": "own CI: ci/run.sh"
+        },
+        "fresh": {
+          "credit": null,
+          "weight": 15.0,
+          "detail": "not a git checkout"
+        },
+        "lockfile": {
+          "credit": 1.0,
+          "weight": 15.0,
+          "detail": "dependencies locked"
+        },
+        "readme": {
+          "credit": 1.0,
+          "weight": 25.0,
+          "detail": "63 words"
+        },
+        "owner file": {
+          "credit": 0.0,
+          "weight": 5.0,
+          "detail": "missing OWNERS, CODEOWNERS"
+        }
+      }
+    },
+    {
+      "project": "packages/core-lib",
+      "score": 100.0,
+      "status": "healthy",
+      "checks": {
+        "tests": {
+          "credit": 1.0,
+          "weight": 25.0,
+          "detail": "1 test file(s)"
+        },
+        "ci": {
+          "credit": 1.0,
+          "weight": 20.0,
+          "detail": "own CI: ci/run.sh"
+        },
+        "fresh": {
+          "credit": null,
+          "weight": 15.0,
+          "detail": "not a git checkout"
+        },
+        "lockfile": {
+          "credit": 1.0,
+          "weight": 15.0,
+          "detail": "no dependencies"
+        },
+        "readme": {
+          "credit": 1.0,
+          "weight": 25.0,
+          "detail": "69 words"
+        },
+        "owner file": {
+          "credit": 1.0,
+          "weight": 5.0,
+          "detail": "ok"
+        }
+      }
+    }
+  ],
+  "stats": {
+    "projects": 7,
+    "average": 57.7,
+    "healthy": 3,
+    "warning": 1,
+    "critical": 3
+  },
+  "git": false
+}

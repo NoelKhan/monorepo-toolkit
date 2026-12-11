@@ -1,0 +1,3 @@
+# notify-worker
+
+Sends emails.

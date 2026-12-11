@@ -1,4 +1,4 @@
-168 projects, average health 53.3: 24 healthy, 61 warning, 83 critical
+168 projects, average health 53.4: 24 healthy, 61 warning, 83 critical
 
 | project | score | status | tests | ci | fresh | lockfile | readme |
 |---|---|---|---|---|---|---|---|
@@ -154,7 +154,6 @@
 | java-spring-showcase | 85 | healthy | yes | yes | yes | no | yes |
 | martech-engineering-mastery | 85 | healthy | yes | yes | yes | no | yes |
 | monolith-microservices-mastery | 85 | healthy | yes | yes | yes | no | yes |
-| monorepo-toolkit | 85 | healthy | yes | yes | no | yes | yes |
 | quantum-computing-mastery | 85 | healthy | yes | yes | yes | no | yes |
 | senior-computer-engineer-mastery | 85 | healthy | yes | yes | yes | no | yes |
 | terraform-multicloud-portfolio | 85 | healthy | yes | yes | yes | no | yes |
@@ -169,4 +168,5 @@
 | iot-smart-environment | 100 | healthy | yes | yes | yes | n/a | yes |
 | local-ci | 100 | healthy | yes | yes | yes | n/a | yes |
 | mockpos | 100 | healthy | yes | yes | yes | yes | yes |
+| monorepo-toolkit | 100 | healthy | yes | yes | yes | yes | yes |
 | streamlab | 100 | healthy | yes | yes | yes | n/a | yes |

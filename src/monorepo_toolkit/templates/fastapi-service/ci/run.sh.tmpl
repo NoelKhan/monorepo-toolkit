@@ -1,7 +1,19 @@
 #!/usr/bin/env bash
 # Local CI for {{name}}: venv, pinned deps, then pytest. Usage: ci/run.sh
+# Needs Python 3.10+ (the patched FastAPI/Starlette releases dropped 3.9); set PYTHON to override.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-[ -x .venv/bin/python ] || python3 -m venv .venv
+ok() { "$1" -c 'import sys; sys.exit(sys.version_info < (3, 10))' 2>/dev/null; }
+PY=${PYTHON:-}
+if [ -n "$PY" ] && ! ok "$PY"; then echo "PYTHON=$PY is older than 3.10" >&2; exit 1; fi
+if [ -z "$PY" ]; then
+  for c in python3.13 python3.12 python3.11 python3.10 python3.14 python3; do
+    if command -v "$c" >/dev/null && ok "$c"; then PY=$c; break; fi
+  done
+fi
+[ -n "$PY" ] || { echo "Python 3.10+ is required; install it or set PYTHON=/path/to/python3.x" >&2; exit 1; }
+# Rebuild a venv left over from an older Python.
+if [ -x .venv/bin/python ] && ! ok .venv/bin/python; then rm -rf .venv; fi
+[ -x .venv/bin/python ] || "$PY" -m venv .venv
 .venv/bin/python -m pip install -q -r requirements.txt pytest
 .venv/bin/python -m pytest -q

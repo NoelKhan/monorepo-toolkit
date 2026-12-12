@@ -34,6 +34,16 @@ def test_each_template_renders_cleanly_and_scores_well(tmp_path, template):
     assert health["status"] == "healthy", health
 
 
+def test_fastapi_template_pins_patched_starlette(tmp_path):
+    scaffold("fastapi-service", "svc", tmp_path, DEFAULTS, into="services")
+    lines = (tmp_path / "services/svc/requirements.txt").read_text().split()
+    pins = dict(line.split("==") for line in lines)
+    assert set(pins) >= {"fastapi", "starlette", "uvicorn"}
+    # starlette < 1.3.1 carries GHSA-82w8-qh3p-5jfq and six older advisories.
+    assert tuple(int(x) for x in pins["starlette"].split(".")) >= (1, 3, 1)
+    assert "sys.version_info < (3, 10)" in (tmp_path / "services/svc/ci/run.sh").read_text()
+
+
 def test_python_package_template_tests_pass(tmp_path):
     scaffold("python-package", "demo-pkg", tmp_path, DEFAULTS)
     proj = tmp_path / "demo-pkg"
